@@ -1,5 +1,5 @@
 schemaVersion: 0.0.1
-isProduction: true
+isProduction: false
 accountableOwners:
   service: 33d7954d-0688-4e7b-9208-087c9e57f21a
 routing:
